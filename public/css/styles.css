@@ -619,7 +619,7 @@ a {
 
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 14px;
 }
 
@@ -3132,4 +3132,14 @@ body { min-width: 320px; }
 /* El LinkedIn del footer conserva el mismo tamaño/efecto que los otros círculos */
 .site-footer .footer-socials a {
     transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+
+/* Estado pendiente de fotografía y LinkedIn para nuevas incorporaciones */
+.team-pending {
+    display: block;
+    margin-top: 8px;
+    color: #8793a5;
+    font-size: 11px;
+    line-height: 1.35;
 }
