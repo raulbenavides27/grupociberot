@@ -632,12 +632,21 @@ a {
 }
 
 .team-card {
+    position: relative;
     border: 1px solid #e4e9f2;
     border-radius: 6px;
     background: #fff;
     padding: 14px 10px 16px;
     text-align: center;
     min-width: 0;
+}
+
+.team-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 3px;
+    background: linear-gradient(90deg, var(--navy), var(--orange));
 }
 
 .team-card img {
