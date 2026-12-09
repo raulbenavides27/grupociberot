@@ -646,7 +646,7 @@ a {
     position: absolute;
     inset: 0 0 auto;
     height: 3px;
-    background: linear-gradient(90deg, #70a9d2, var(--orange));
+    background: linear-gradient(90deg, #70a9d2 0%, #70a9d2 80%, var(--orange) 100%);
 }
 
 .team-card img {
