@@ -651,12 +651,13 @@ a {
     background: linear-gradient(90deg, #70a9d2 0%, #70a9d2 80%, var(--orange) 100%);
 }
 
-.team-card img {
-    width: 100%;
+.team-card > img {
+    width: 92px;
     height: 92px;
-    object-fit: contain;
-    object-position: center bottom;
+    object-fit: cover;
+    object-position: center 20%;
     margin: 0 auto 12px;
+    border-radius: 4px;
 }
 
 .team-avatar {
