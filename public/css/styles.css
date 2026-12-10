@@ -655,9 +655,9 @@ a {
 }
 
 .team-photo-frame {
-    width: 112px;
-    height: 112px;
-    flex: 0 0 112px;
+    width: 100px;
+    height: 100px;
+    flex: 0 0 100px;
     overflow: hidden;
     margin: 0 auto 12px;
     border-radius: 4px;
@@ -677,9 +677,9 @@ a {
 }
 
 .team-avatar {
-    width: 112px;
-    height: 112px;
-    flex: 0 0 112px;
+    width: 100px;
+    height: 100px;
+    flex: 0 0 100px;
     margin: 0 auto 12px;
     border-radius: 50%;
     background: #f0f4fa;
@@ -690,8 +690,8 @@ a {
 }
 
 .team-avatar svg {
-    width: 60px;
-    height: 60px;
+    width: 56px;
+    height: 56px;
     fill: #7891ad;
 }
 
@@ -3115,6 +3115,7 @@ body { min-width: 320px; }
 }
 .team-card > .team-linkedin {
     margin: auto auto 0 !important;
+    transform: translateY(7px);
 }
 .team-linkedin img {
     width: 25px !important;
