@@ -623,13 +623,30 @@ a {
     gap: 14px;
 }
 
+.team-grid--grouped {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.team-subsection-head {
+    margin-top: 40px;
+}
+
 .team-card {
+    position: relative;
     border: 1px solid #e4e9f2;
     border-radius: 6px;
     background: #fff;
     padding: 14px 10px 16px;
     text-align: center;
     min-width: 0;
+}
+
+.team-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 3px;
+    background: linear-gradient(90deg, #70a9d2 0%, #70a9d2 80%, var(--orange) 100%);
 }
 
 .team-card img {
